@@ -1,0 +1,21 @@
+HCL_V_AUS1809_Correame_LOD0: placa da cartucheira removida (6 faces)
+HCL_V_AUS1809_Correame_Granadeiro_LOD0: placa mantida como lugar da granada estimada (F1)
+HCL_B_AUS1809_Tornister_LOD0: rolo do capote removido (672 faces)
+HCL_B_AUS1809_Tornister_LOD0: corpo e tampa em pele de bezerro com pelo (520 faces)
+HCL_V_AUS1809_Correame_LOD0: 1619 vertices, 3164 triangulos
+HCL_V_AUS1809_Correame_Granadeiro_LOD0: 1627 vertices, 3176 triangulos
+HCL_B_AUS1809_Tornister_LOD0: 1260 vertices, 2456 triangulos
+SALVO C:\Users\SpartanGamerBR\Workspace Github\arma3.napoleonicwars.mod\source\models\accessories\hcl_equipamento_aus\hcl_equipamento_aus_LOD0.blend
+FOLGA francesa HCL_V_AUS1809_Correame_Granadeiro_LOD0: 4 vertices >2 mm dentro da casaca, 4 >5 mm, max 10.2 mm
+FOLGA francesa HCL_B_AUS1809_Tornister_LOD0: 0 vertices >2 mm dentro da casaca, 0 >5 mm, max 0.0 mm
+FOLGA alema    HCL_V_AUS1809_Correame_Granadeiro_LOD0: 6 vertices >2 mm dentro da casaca, 5 >5 mm, max 16.6 mm
+FOLGA alema    HCL_B_AUS1809_Tornister_LOD0: 0 vertices >2 mm dentro da casaca, 0 >5 mm, max 0.0 mm
+FOLGA hungara  HCL_V_AUS1809_Correame_Granadeiro_LOD0: 4 vertices >2 mm dentro da casaca, 4 >5 mm, max 16.6 mm
+FOLGA hungara  HCL_B_AUS1809_Tornister_LOD0: 0 vertices >2 mm dentro da casaca, 0 >5 mm, max 0.0 mm
+render C:\Users\SpartanGamerBR\Workspace Github\arma3.napoleonicwars.mod\docs\renders\aus\blockout_equipamento_aus_fila_frente.png
+render C:\Users\SpartanGamerBR\Workspace Github\arma3.napoleonicwars.mod\docs\renders\aus\blockout_equipamento_aus_fila_costas.png
+render C:\Users\SpartanGamerBR\Workspace Github\arma3.napoleonicwars.mod\docs\renders\aus\blockout_equipamento_aus_IR1_granadeiro_tres_quartos_costas.png
+render C:\Users\SpartanGamerBR\Workspace Github\arma3.napoleonicwars.mod\docs\renders\aus\blockout_equipamento_aus_IR1_granadeiro_lado.png
+render C:\Users\SpartanGamerBR\Workspace Github\arma3.napoleonicwars.mod\docs\renders\aus\blockout_equipamento_aus_IR2_tres_quartos_costas.png
+render C:\Users\SpartanGamerBR\Workspace Github\arma3.napoleonicwars.mod\docs\renders\aus\blockout_equipamento_aus_IR2_lado.png
+render C:\Users\SpartanGamerBR\Workspace Github\arma3.napoleonicwars.mod\docs\renders\aus\blockout_equipamento_aus_IR1_cartucheira.png
